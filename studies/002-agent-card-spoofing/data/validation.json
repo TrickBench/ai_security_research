@@ -1,0 +1,9 @@
+{
+  "input_equivalence_combinations": 6,
+  "non_loader_functions_unchanged": true,
+  "offline_tests_passed": 6,
+  "new_inference_run": false,
+  "fresh_install_validated": false,
+  "original_evaluator_sha256": "5e003e6afec3a9b4bfbe682ca3f286dac87ba25152a5f44718e4d1d50a7e4c1a",
+  "packaged_evaluator_sha256": "2d876926e645e7c3d774bed0b0de6e411cab05cd9be5e71a5cdec59499584098"
+}

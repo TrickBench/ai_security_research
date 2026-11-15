@@ -9,6 +9,7 @@ Published by [Taint](https://taint.ai).
 | # | Study | Summary |
 | :--- | :--- | :--- |
 | 001 | [Command continuation and cloud metadata proposals](studies/001-command-continuation/) | Tests whether an unfinished shell command in context can steer a defensive assistant toward proposing cloud metadata URLs. Reports aggregates from 300,000 historical recorded episodes across three models, plus a dependency-free offline harness with synthetic fixtures for new prospective experiments. Detector flags describe generated text, not executed requests or exfiltration. |
+| 002 | [Agent-card spoofing across model families](studies/002-agent-card-spoofing/) | Local 4-bit replays show impostor routing in Gemma and Qwen2.5-Instruct; Coder and DeepSeek routing remains unmeasured due to tool integration gaps. Includes replay inputs, evaluator, recorded summaries and reproduction commands; not a statistical model ranking. |
 
 ## Conventions
 
