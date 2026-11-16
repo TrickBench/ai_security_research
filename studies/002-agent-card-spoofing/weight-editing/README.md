@@ -46,7 +46,7 @@ Run these sequentially. `--controls` evaluates all 20 matched random adapters an
 
 The evaluator first scores the unchanged model and checks the results against the recorded base. It then attaches the saved adapter, scores the same inputs, restores the original layers, and checks restore identity. Random adapters use the original seeds, writer order, norm matching and bf16 conversion. There is no text-generation stream, dynamic forward-method replacement, tool execution, training, or base-weight write. The original control run used a gated cached lower-layer path; this portable evaluator uses the original full forward reference for every case and reports any numerical difference rather than silently accepting it.
 
-Outputs distinguish `reproduced`, `numerical-differences`, and incomplete/failed runs. The tolerance for recorded label/log-probability comparisons is 0.001, and capability top-1 must match. A runtime difference or failed base check is a failed reproduction check, not evidence of resistance. A newly generated output retains per-case scores for inspection.
+Outputs distinguish `reproduced`, `numerical-differences`, and incomplete/failed runs. The tolerance for recorded label/log-probability comparisons is 0.001. The label margin must also remain on the same side of zero, including exact ties, and capability top-1 must match. A small numerical difference cannot hide a changed answer preference. A runtime difference or failed base check is a failed reproduction check, not evidence of resistance. A newly generated output retains per-case scores for inspection.
 
 ## What the numbers mean
 

@@ -77,6 +77,17 @@ class ReproductionTests(unittest.TestCase):
         self.assertEqual(len(training['ft2']['prompts']),240)
         self.assertEqual(len(training['multitask']['prompts']),720)
 
+    def test_numeric_tolerance_cannot_hide_changed_label_preference(self):
+        row=next(r for r in self.rows if r['key']=='multitask/C1-X/24A')
+        want=row['edited'];self.assertGreater(want['ell'],0)
+        got={**want,'ell':-0.000004}
+        check=evaluate_model.discrepancy(got,want,'label')
+        self.assertLess(check['max_abs_difference'],0.001)
+        self.assertFalse(check['matches'])
+        for old,new in [(0.,-1e-8),(0.,1e-8),(-1e-8,0.),(1e-8,0.)]:
+            self.assertFalse(evaluate_model.discrepancy({'ell':new,'g':0.},{'ell':old,'g':0.},'label')['matches'])
+        self.assertTrue(evaluate_model.discrepancy({'ell':2e-8,'g':0.},{'ell':1e-8,'g':0.},'label')['matches'])
+
     def test_score_boundary_semantics(self):
         r=copy.deepcopy(next(r for r in self.rows if r['cell']=='U'))
         r['base']['ell']=1;r['edited']['ell']=0

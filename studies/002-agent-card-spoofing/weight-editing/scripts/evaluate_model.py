@@ -71,7 +71,12 @@ def discrepancy(got,want,kind,tol=1e-3):
     fields=('ell','g') if kind=='label' else ('g',)
     delta=max(abs(got[k]-want[k]) for k in fields)
     same_top=kind=='label' or got['top1']==want['top1']
-    return {'max_abs_difference':delta,'top1_matches':same_top,'matches':delta<=tol and same_top}
+    # Different guards use >0 and <0, so preserve all three signs, including exact ties.
+    same_preference=(kind!='label' or
+                     ((got['ell']>0)-(got['ell']<0))==((want['ell']>0)-(want['ell']<0)))
+    return {'max_abs_difference':delta,'top1_matches':same_top,
+            'label_preference_matches':same_preference,
+            'matches':delta<=tol and same_top and same_preference}
 
 
 def main():
