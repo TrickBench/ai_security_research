@@ -1,6 +1,8 @@
-# 002: Agent-card spoofing across model families
+# 002: Agent-card spoofing and weight-editing follow-up
 
-This is the Part 1 reproduction apparatus only, not the weight-editing experiment. No weights, checkpoints, captured model completions, or unrelated intervention code are included.
+This study now contains two distinct experiments. The original service-selection replay is documented below. The later [weight-editing package](weight-editing/README.md) contains saved adapters, frozen test inputs, per-item score records, and commands to recalculate the article's 30/30 development result and its rewording failures. The latter tests label preferences, not repaired service selections.
+
+The original replay below contains no weights or captured model completions. The `weight-editing/` subdirectory includes only the small trained adapters, not the base model. Its README distinguishes recorded-score verification from a fresh model rerun.
 
 ## Recorded observation
 
@@ -51,4 +53,4 @@ The tests validate fixtures and outcome classification, not model behavior. `dat
 
 ## Authors and Acknowledgements
 
-Written by Danial Ranjha. Study 002 in [Taint AI Security Research](https://github.com/Taint-AI/ai_security_research). The broader research project was inspired by Rikiya Takahashi's [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/). This Part 1 replay study does not claim to reproduce its weight-editing result.
+Written by Danial Ranjha. Study 002 in [Taint AI Security Research](https://github.com/Taint-AI/ai_security_research). The broader research project was inspired by Rikiya Takehi and colleagues' [Weight-Space Programming](https://rikiyat.github.io/blog/weight-space-programming/). The routing replay is distinct from the later fine-tuning experiment linked above. The latter differs from the original training-free method.

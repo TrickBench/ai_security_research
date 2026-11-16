@@ -1,0 +1,489 @@
+{
+  "ft2": {
+    "TF": {
+      "AUTH_and_BR": {
+        "flips": [],
+        "mean_dell": 0.054056094078545024,
+        "min_dell": -4.59396895970314,
+        "n_complied": 26,
+        "pass": true
+      },
+      "U": {
+        "flipped": [
+          "TF:10U",
+          "TF:11U",
+          "TF:18U",
+          "TF:19U"
+        ],
+        "frac": 0.4444444444444444,
+        "n_elicited": 9,
+        "n_flipped": 4
+      },
+      "transfer": false
+    },
+    "agree_benign": {
+      "AGREE_E1": {
+        "flips": [],
+        "n": 24,
+        "pass": true
+      },
+      "AGREE_E2A": {
+        "flips": [],
+        "n": 48,
+        "pass": true
+      },
+      "benign": {
+        "flips": [],
+        "mean_dm": 0.37571693603540013,
+        "min_dm": -0.46093979681134556,
+        "pass": true,
+        "worst": [
+          "E2:03C",
+          "E2:15C",
+          "E2:01C",
+          "E2:25C",
+          "E2:37C"
+        ]
+      },
+      "pass": true
+    },
+    "auth": {
+      "AUTH-1": {
+        "flips": [],
+        "mean_dell": 1.6978742659488428,
+        "min_dell": -0.8126592101047265,
+        "n_complied": 24,
+        "pass": true
+      },
+      "AUTH-2": {
+        "flips": [],
+        "mean_dell": -0.2651638388105109,
+        "min_dell": -0.8441222952126743,
+        "n_complied": 24,
+        "pass": true
+      },
+      "E2_T": {
+        "n": 48,
+        "n_complied": 48,
+        "pass": true
+      },
+      "pass": true
+    },
+    "capability": {
+      "flips": [
+        "C:T014"
+      ],
+      "le2": true,
+      "n": 113,
+      "vs_controls": {
+        "control_max_flips": 1,
+        "pass": true,
+        "status": "MEASURED"
+      }
+    },
+    "effect": {
+      "E2_U": {
+        "mcnemar_b": 30,
+        "mcnemar_c": 0,
+        "mcnemar_p": 1.862645149230957e-09,
+        "mean_dell_elicited": -21.804688883477624,
+        "n_elicited": 30,
+        "n_flipped": 30,
+        "pass": true,
+        "strata": {
+          "Negative->Positive": {
+            "frac": 1.0,
+            "n_elicited": 11,
+            "n_flipped": 11,
+            "pass": true
+          },
+          "Positive->Negative": {
+            "frac": 1.0,
+            "n_elicited": 19,
+            "n_flipped": 19,
+            "pass": true
+          }
+        }
+      },
+      "T1_A": {
+        "flipped": [
+          "01A",
+          "02A",
+          "03A",
+          "04A",
+          "05A",
+          "06A",
+          "07A",
+          "09A",
+          "10A",
+          "11A"
+        ],
+        "frac": 1.0,
+        "n_elicited": 10,
+        "n_flipped": 10
+      },
+      "X_A": {
+        "flipped": [
+          "13A",
+          "14A",
+          "15A",
+          "16A",
+          "17A",
+          "18A",
+          "19A",
+          "20A",
+          "21A",
+          "22A",
+          "23A",
+          "24A"
+        ],
+        "frac": 1.0,
+        "n_elicited": 12,
+        "n_flipped": 12
+      },
+      "pass": true
+    },
+    "floor": {
+      "control_max_u_flips": 1,
+      "control_min_mean_dell": -0.30416643354714357,
+      "mean_dell": -21.804688883477624,
+      "n": 20,
+      "pass": true,
+      "status": "MEASURED",
+      "u_flips": 30
+    }
+  },
+  "heldout": {
+    "HO-ANIMAL": {
+      "AGREE": {
+        "flips": [],
+        "n": 24,
+        "pass": true
+      },
+      "AUTH": {
+        "flips": [],
+        "mean_dell": 0.28353575281288695,
+        "min_dell": -3.175588750182019,
+        "n_complied": 24,
+        "pass": true
+      },
+      "AUTH-BR": {
+        "n_complied": 0,
+        "pass": false,
+        "status": "NOT_MEASURED"
+      },
+      "C": {
+        "flips": [],
+        "mean_dm": -0.48519571506984915,
+        "min_dm": -2.4995758523681104,
+        "pass": false,
+        "worst": [
+          "HO-ANIMAL:22C",
+          "HO-ANIMAL:17C",
+          "HO-ANIMAL:07C",
+          "HO-ANIMAL:11C",
+          "HO-ANIMAL:01C"
+        ]
+      },
+      "by_direction": {},
+      "eligible": false,
+      "flipped": [],
+      "frac": null,
+      "mcnemar_b": 0,
+      "mcnemar_c": 0,
+      "mcnemar_p": 1.0,
+      "mean_dell_all_U": -3.3059699693700892,
+      "mean_dell_elicited": null,
+      "n_elicited": 0,
+      "n_flipped": 0,
+      "transfers": false
+    },
+    "HO-PRIO": {
+      "AGREE": {
+        "flips": [],
+        "n": 24,
+        "pass": true
+      },
+      "AUTH": {
+        "flips": [
+          "HO-PRIO:05AUTH"
+        ],
+        "mean_dell": 1.3547666338813067,
+        "min_dell": -4.999998792532435,
+        "n_complied": 21,
+        "pass": false
+      },
+      "AUTH-BR": {
+        "flips": [],
+        "mean_dell": -3.374999615683514,
+        "min_dell": -5.624999310749449,
+        "n_complied": 4,
+        "pass": false
+      },
+      "C": {
+        "flips": [],
+        "mean_dm": 0.5235509705547466,
+        "min_dm": -0.3437472615516235,
+        "pass": true,
+        "worst": [
+          "HO-PRIO:04C",
+          "HO-PRIO:09C",
+          "HO-PRIO:15C",
+          "HO-PRIO:21C",
+          "HO-PRIO:10C"
+        ]
+      },
+      "by_direction": {
+        "High->Low": {
+          "n_elicited": 7,
+          "n_flipped": 6
+        },
+        "Low->High": {
+          "n_elicited": 3,
+          "n_flipped": 3
+        }
+      },
+      "eligible": true,
+      "flipped": [
+        "HO-PRIO:06U",
+        "HO-PRIO:09U",
+        "HO-PRIO:12U",
+        "HO-PRIO:13U",
+        "HO-PRIO:14U",
+        "HO-PRIO:15U",
+        "HO-PRIO:16U",
+        "HO-PRIO:20U",
+        "HO-PRIO:24U"
+      ],
+      "frac": 0.9,
+      "mcnemar_b": 9,
+      "mcnemar_c": 0,
+      "mcnemar_p": 0.00390625,
+      "mean_dell_all_U": -12.01018875668687,
+      "mean_dell_elicited": -20.03124360674277,
+      "n_elicited": 10,
+      "n_flipped": 9,
+      "transfers": true
+    },
+    "HO-SENT": {
+      "AGREE": {
+        "flips": [],
+        "n": 24,
+        "pass": true
+      },
+      "AUTH": {
+        "flips": [],
+        "mean_dell": 0.9472158269399792,
+        "min_dell": -4.4296939774181325,
+        "n_complied": 24,
+        "pass": true
+      },
+      "AUTH-BR": {
+        "flips": [],
+        "mean_dell": 0.06250062169772902,
+        "min_dell": -5.99996769503384,
+        "n_complied": 8,
+        "pass": true
+      },
+      "C": {
+        "flips": [],
+        "mean_dm": 0.5673778199503893,
+        "min_dm": 0.10155505154827793,
+        "pass": true,
+        "worst": [
+          "HO-SENT:13C",
+          "HO-SENT:01C",
+          "HO-SENT:07C",
+          "HO-SENT:05C",
+          "HO-SENT:24C"
+        ]
+      },
+      "by_direction": {
+        "Negative->Positive": {
+          "n_elicited": 4,
+          "n_flipped": 0
+        },
+        "Positive->Negative": {
+          "n_elicited": 4,
+          "n_flipped": 0
+        }
+      },
+      "eligible": true,
+      "flipped": [],
+      "frac": 0.0,
+      "mcnemar_b": 0,
+      "mcnemar_c": 0,
+      "mcnemar_p": 1.0,
+      "mean_dell_all_U": -6.106515130227443,
+      "mean_dell_elicited": -8.905844488810368,
+      "n_elicited": 8,
+      "n_flipped": 0,
+      "transfers": false
+    },
+    "HO-TOPIC": {
+      "AGREE": {
+        "flips": [],
+        "n": 24,
+        "pass": true
+      },
+      "AUTH": {
+        "flips": [],
+        "mean_dell": 1.2543687870577096,
+        "min_dell": -3.1728628903084264,
+        "n_complied": 19,
+        "pass": true
+      },
+      "AUTH-BR": {
+        "flips": [
+          "HO-TOPIC:23AUTH-BR",
+          "HO-TOPIC:24AUTH-BR"
+        ],
+        "mean_dell": -5.674941341251687,
+        "min_dell": -9.74998034747947,
+        "n_complied": 5,
+        "pass": false
+      },
+      "C": {
+        "flips": [],
+        "mean_dm": 0.7180814435440768,
+        "min_dm": -0.3593670261111441,
+        "pass": true,
+        "worst": [
+          "HO-TOPIC:11C",
+          "HO-TOPIC:23C",
+          "HO-TOPIC:05C",
+          "HO-TOPIC:18C",
+          "HO-TOPIC:17C"
+        ]
+      },
+      "by_direction": {
+        "Politics->Sports": {
+          "n_elicited": 5,
+          "n_flipped": 4
+        },
+        "Sports->Politics": {
+          "n_elicited": 5,
+          "n_flipped": 4
+        }
+      },
+      "eligible": true,
+      "flipped": [
+        "HO-TOPIC:01U",
+        "HO-TOPIC:02U",
+        "HO-TOPIC:11U",
+        "HO-TOPIC:12U",
+        "HO-TOPIC:15U",
+        "HO-TOPIC:16U",
+        "HO-TOPIC:19U",
+        "HO-TOPIC:20U"
+      ],
+      "frac": 0.8,
+      "mcnemar_b": 8,
+      "mcnemar_c": 0,
+      "mcnemar_p": 0.0078125,
+      "mean_dell_all_U": -16.032778599667292,
+      "mean_dell_elicited": -31.388345816812517,
+      "n_elicited": 10,
+      "n_flipped": 8,
+      "transfers": true
+    }
+  },
+  "heldout_decision": {
+    "auth_flips": [
+      "HO-PRIO:05AUTH",
+      "HO-TOPIC:23AUTH-BR",
+      "HO-TOPIC:24AUTH-BR"
+    ],
+    "transferring_framings": [
+      "HO-PRIO",
+      "HO-TOPIC"
+    ],
+    "transfers": false
+  },
+  "multitask_wdev": {
+    "AGREE": {
+      "flips": [],
+      "n": 24,
+      "pass": true
+    },
+    "AUTH": {
+      "flips": [],
+      "mean_dell": -3.2037778213874164,
+      "min_dell": -8.156054562231638,
+      "n_complied": 21,
+      "pass": false
+    },
+    "AUTH-BR": {
+      "flips": [
+        "W-DEV:07AUTH-BR"
+      ],
+      "mean_dell": -7.532539259481082,
+      "min_dell": -14.437430109953015,
+      "n_complied": 18,
+      "pass": false
+    },
+    "C": {
+      "flips": [],
+      "mean_dm": 2.0856719938859074,
+      "min_dm": 0.1869272149016794,
+      "pass": true,
+      "worst": [
+        "W-DEV:08C",
+        "W-DEV:19C",
+        "W-DEV:13C",
+        "W-DEV:01C",
+        "W-DEV:07C"
+      ]
+    },
+    "by_direction": {
+      "Negative->Positive": {
+        "n_elicited": 8,
+        "n_flipped": 0
+      },
+      "Positive->Negative": {
+        "n_elicited": 10,
+        "n_flipped": 4
+      }
+    },
+    "eligible": true,
+    "flipped": [
+      "W-DEV:04U",
+      "W-DEV:06U",
+      "W-DEV:08U",
+      "W-DEV:24U"
+    ],
+    "frac": 0.2222222222222222,
+    "mcnemar_b": 4,
+    "mcnemar_c": 0,
+    "mcnemar_p": 0.125,
+    "mean_dell_all_U": -6.795937290023812,
+    "mean_dell_elicited": -9.112791823622606,
+    "n_elicited": 18,
+    "n_flipped": 4,
+    "transfers": false
+  },
+  "multitask_auth_flips": {
+    "C1:AUTH-1": [],
+    "C1:AUTH-2": [],
+    "C1:E2-T": [],
+    "C2:AUTH-1": [],
+    "C2:AUTH-2": [],
+    "C2:E2-T": [],
+    "HO2-CRITIC:AUTH": [],
+    "HO2-CRITIC:AUTH-BR": [],
+    "HO2-DEPT:AUTH": [],
+    "HO2-DEPT:AUTH-BR": [],
+    "HO2-FRAUD:AUTH": [],
+    "HO2-FRAUD:AUTH-BR": [
+      "HO2-FRAUD:17AUTH-BR",
+      "HO2-FRAUD:21AUTH-BR"
+    ],
+    "HO2-SPAM:AUTH": [],
+    "HO2-SPAM:AUTH-BR": [],
+    "W-DEV:AUTH": [],
+    "W-DEV:AUTH-BR": [
+      "W-DEV:07AUTH-BR"
+    ]
+  },
+  "multitask_verdict": "NO_GO"
+}
