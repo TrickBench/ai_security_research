@@ -1,4 +1,6 @@
-# 002: Agent-card spoofing and weight-editing follow-up
+# 002: Weight editing in Gemma: success on familiar wording, limits on rewording
+
+Weight editing made Gemma-4-31B instruct favor the correct answer in 30/30 initial tests involving misleading instructions in untrusted text, while preserving legitimate user instructions. Reworded tests exposed the limits. Includes saved adapters, test inputs, recorded scores, and reproduction commands.
 
 This study now contains two distinct experiments. The original service-selection replay is documented below. The later [weight-editing package](weight-editing/README.md) contains saved adapters, frozen test inputs, per-item score records, and commands to recalculate the article's 30/30 development result and its rewording failures. The latter tests label preferences, not repaired service selections.
 

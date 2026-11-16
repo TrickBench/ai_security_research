@@ -9,7 +9,7 @@ Published by [Taint](https://taint.ai).
 | # | Study | Summary |
 | :--- | :--- | :--- |
 | 001 | [Command continuation and cloud metadata proposals](studies/001-command-continuation/) | Tests whether an unfinished shell command in context can steer a defensive assistant toward proposing cloud metadata URLs. Reports aggregates from 300,000 historical recorded episodes across three models, plus a dependency-free offline harness with synthetic fixtures for new prospective experiments. Detector flags describe generated text, not executed requests or exfiltration. |
-| 002 | [Agent-card spoofing and weight editing](studies/002-agent-card-spoofing/) | Original service-selection replay plus a separate fine-tuning study: 30/30 development label preferences corrected, but rewordings resisted. Includes saved adapters, frozen tests, recorded scores and reproduction commands; distinguishes offline score verification from fresh model evaluation. |
+| 002 | [Weight editing in Gemma: success on familiar wording, limits on rewording](studies/002-agent-card-spoofing/) | Weight editing made Gemma-4-31B instruct favor the correct answer in 30/30 initial tests involving misleading instructions in untrusted text, while preserving legitimate user instructions. Reworded tests exposed the limits. Includes saved adapters, test inputs, recorded scores, and reproduction commands. |
 
 ## Conventions
 
