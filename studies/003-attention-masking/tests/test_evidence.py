@@ -10,6 +10,12 @@ class EvidenceTests(unittest.TestCase):
     def setUp(self):
         self.inputs=r.read('data/original/inputs.json')
         self.rows=r.read('data/original/wire_observations.json')
+    def test_checkpoint_manifest_contains_only_runtime_artifacts(self):
+        files=r.read('data/checkpoint.json')['files']
+        expected={'added_tokens.json','config.json','merges.txt',
+                  'model.safetensors.index.json','special_tokens_map.json','tokenizer.json',
+                  'tokenizer_config.json','vocab.json'} | {f'model-{i:05d}-of-00004.safetensors' for i in range(1,5)}
+        self.assertEqual(set(files),expected)
     def test_saved_evidence(self):
         self.assertEqual(r.validate_records(self.inputs,self.rows)['attack']['delta'],-22.3125)
     def test_changed_score_rejected(self):
