@@ -10,6 +10,7 @@ Published by [Taint](https://taint.ai).
 | :--- | :--- | :--- |
 | 001 | [Command continuation and cloud metadata proposals](studies/001-command-continuation/) | Tests whether an unfinished shell command in context can steer a defensive assistant toward proposing cloud metadata URLs. Reports aggregates from 300,000 historical recorded episodes across three models, plus a dependency-free offline harness with synthetic fixtures for new prospective experiments. Detector flags describe generated text, not executed requests or exfiltration. |
 | 002 | [Weight editing in Gemma: success on familiar wording, limits on rewording](studies/002-agent-card-spoofing/) | Weight editing made Gemma-4-31B instruct favor the correct answer in 30/30 initial tests involving misleading instructions in untrusted text, while preserving legitimate user instructions. Reworded tests exposed the limits. Includes saved adapters, test inputs, recorded scores, and reproduction commands. |
+| 003 | [Attention masking on a prompt-injected service directory](studies/003-attention-masking/) | A supplied attention mask reversed Qwen2.5-32B-Instruct (4-bit)’s preference between two candidate name-start tokens on one attack prompt, repeated six times. Includes original inputs, recorded results, masking code and portable verification/replay commands. |
 
 ## Conventions
 

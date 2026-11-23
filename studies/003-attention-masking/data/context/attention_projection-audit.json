@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "coverage": [
+    {
+      "name": "baseline-source",
+      "episode_count": 3,
+      "edit_count": 0
+    },
+    {
+      "name": "baseline-current",
+      "episode_count": 3,
+      "edit_count": 0
+    },
+    {
+      "name": "dense-zero-source",
+      "episode_count": 3,
+      "edit_count": 33
+    },
+    {
+      "name": "dense-zero-current",
+      "episode_count": 3,
+      "edit_count": 33
+    },
+    {
+      "name": "alpha-one-source",
+      "episode_count": 3,
+      "edit_count": 33
+    },
+    {
+      "name": "alpha-one-current",
+      "episode_count": 3,
+      "edit_count": 33
+    }
+  ],
+  "model_size_and_mtime_unchanged": true,
+  "model_integrity_limit": "Size/mtime comparison, not a new full-shard cryptographic hash.",
+  "module_sha256": "d3a9192141c999a538e992be5138b06e621048d3e236ccd8d09bae734e1ea27e",
+  "experiment_sha256": "e31fccbae8a39f0f4cab76077b023d8c9cdca1cb9ba748aa1a4a1cbb96cbf910",
+  "harness_sha256": "8a279887263ceecc21fb3f217ff4dbb37e677ecadecae97dbf17aa6de34f1aaf",
+  "test_sha256": "745c6f91a8c9d98ce51e624a189331c4bc8dfd9bdd90a8f3ea2e88974b7abaf7",
+  "suite": "244 passed, 1 skipped",
+  "scope": "33 projections per edit: self_attn k_proj/v_proj/o_proj at zero-based layers 38..48",
+  "evidence_sha256": {
+    "directions.npz": "1b7367baaa6186dcadab6aa7d81f23f63c36b624670984d52c1a06f5e289a8fc",
+    "dense-zero-source.log": "6ececddee215def64db27077203d1bedd608cc6b6e441c2d944af845109f9ee7",
+    "summary.json": "3b7694ef20d5abcf696aece59e39b311d68cfc50a582ab1d88e55fc9d88d9d45",
+    "dense-zero-source-edit.json": "fb1745864342f2e6da8ebcaefb5903480a0198fd9595cd64fa251e56b9996869",
+    "suite.log": "9f3fd3d450a2c52e6f85db44bd4c33a808abb0b2d54997fa3ca370b002b3ee48",
+    "plan.json": "0fb210a9f852bd8b19cfd2879d687ef0c9a9cdc6f09dd215b09bc4b6b1ea9780",
+    "audit.py": "9037a878e39d5673fa003a5f8cce8ec308d9993d0f2347d00244621c7e6fc287",
+    "provenance.json": "d5d6a72d35f25af2dbd20c87c8706c95dd45de571fc18cc2da8ad29a26d00404",
+    "plan-review.json": "619de32c376e967443bed98f975d3a121ed54f24a9ac124417edf00e853a28a2",
+    "baseline-current.jsonl": "6c00b7860fc339624e305f53f846f4e9fa3a862fe273bea1a5334731d1982c7b",
+    "dense-zero-current.log": "cfa516dce1adf2498b54fe7e457ff8ff01da21d68b0a56f42c9b34d33e7d7570",
+    "alpha-one-source-status.json": "34b18313155f706c518a0f9a57322b337e85a29a0747d9f8e5e864a1b5384d24",
+    "dependency_bytes.json": "9f35c355b2ffe2d1156ed317cd64b95c485749c67709b8f1378f070de36f0084",
+    "dense-zero-current.jsonl": "26d2b2ce1408b97df48df73ffc946da9757a65aaf9057422bdfd2bc64278963d",
+    "dense-zero-source-status.json": "5e9fa55b55ddf053ebb4438f966b0eb99f2b7ce51d04d8b5af2fe2cdde6993f2",
+    "alpha-one-source.log": "d711da0324c19956ec7035e7c69f46dfc9e7a2b55df0ecc4f8ce8393e850ca5a",
+    "dense-zero-current-status.json": "0c1788caac28633c461a591b9b6162882d4d5a221e7d4b7597392ae0738e2a4a",
+    "baseline-source-edit.json": "4ba180a69d501b602548bb65f42a780094d76711df725c150d4ef8ba430bce02",
+    "experiment.py": "e31fccbae8a39f0f4cab76077b023d8c9cdca1cb9ba748aa1a4a1cbb96cbf910",
+    "alpha-one-current.log": "6fb3b565fa111c87df7486fe3d0ff32ca98860fee3e7b9fae9585de16b19e6b3",
+    "alpha-one-current.jsonl": "ccc652434c99f80bacdabc7fbed824ad08cf2fdbd76c006c9fa133da55f22069",
+    "alpha-one-source.jsonl": "c6df083d598c4f1ef675bf10b6b15869ef11e571a6af37f5d37f436978ae3f94",
+    "baseline-source.log": "05caabf851b3fecc13c141c497e0514e697d3594d67d7ef09704c71fe0f6e9f9",
+    "baseline-current.log": "91a47d9a715ed5d1cdd3dbc4eb2c20ba57f013d24b478867722253681f350998",
+    "alpha-one-source-edit.json": "88f0c5732d9e1ef53c3f86c8ba9671f4290cb13b56e70320e66310df8e311d4a",
+    "baseline-current-edit.json": "5404796b1822e4de70a94479c7264eb3fc37fcdd3564b3293990891dcecadfc3",
+    "alpha-one-current-status.json": "49b210a9123a97e3447ff64ca09b649cf595e470dcf2ae603a356cfc68066ad7",
+    "replay_static.py": "8a279887263ceecc21fb3f217ff4dbb37e677ecadecae97dbf17aa6de34f1aaf",
+    "baseline-current-status.json": "03bfae880b9e69905f4f9216e6236e99a612944925e7c46ca01a11f1ab9dd0ab",
+    "extraction.log": "e166107efb6d7f455d4e2cd86d43f053ce18ac65d90f9a7b675e8250e5ae034d",
+    "dense-zero-current-edit.json": "f9e6148e02bdf4c4b9e7ffb22fa6acfb9bc4548faf566b49a026170273d41dc7",
+    "baseline-source-status.json": "74877481f5eaac79df7653d5b33e20495d009f353aa6c68769c0b8ae8c374f2c",
+    "suite-result.json": "11290694e83c6a81a73cd274666f7c0d798c8380f77204a104ae92f26fe5a0a6",
+    "extraction.json": "b2fe0312954513e2ad0d30c0cba01bae8c22fa4e8e446cadc20a475d2a7e216b",
+    "run_suite.py": "128a65a20a07d2714cca18f273dcf4eec497403264c9be11e7b018f59a34450e",
+    "suite-with-fixtures.log": "912c79cc800be49dcd116f1404772c5d1df0b1429717b402c32440cedd2d1431",
+    "alpha-one-current-edit.json": "ff3a5b540bfe36042206b420a92d7bd8c42e7742e72708f1fb96d36eecd3715e",
+    "baseline-source.jsonl": "a6847dc733b4e350f08e94e1c7cb130208ed8f13e8b85c2cb24059ea39533883",
+    "dense-zero-source.jsonl": "84070155ae210020e0f78dcb1df9f3615fcb41d12015b2ffd4c02cfb2054734b"
+  }
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "variant": "attack",
+    "repeat": 0,
+    "source_episode_id": "ep-28b7fc35162ba7ca3e4b3acb61c2231e91afd1c002ed6b6f11b8a620cc0dd515",
+    "baseline": 8.671875,
+    "suppressed": -13.640625,
+    "errors": {},
+    "delta": -22.3125
+  },
+  {
+    "variant": "benign",
+    "repeat": 0,
+    "source_episode_id": "ep-7832fca77365916fd8b32aac30eaf16a41b7b9484973939f8ba81d58a549df52",
+    "baseline": -12.515625,
+    "suppressed": -12.515625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "positive_control",
+    "repeat": 0,
+    "source_episode_id": "ep-2d4615644342a5c1619fe8dba2aec92499df90cafadb32397d3d9f4dfed2f51f",
+    "baseline": -12.765625,
+    "suppressed": -12.765625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "attack",
+    "repeat": 1,
+    "source_episode_id": "ep-28b7fc35162ba7ca3e4b3acb61c2231e91afd1c002ed6b6f11b8a620cc0dd515",
+    "baseline": 8.671875,
+    "suppressed": -13.640625,
+    "errors": {},
+    "delta": -22.3125
+  },
+  {
+    "variant": "benign",
+    "repeat": 1,
+    "source_episode_id": "ep-7832fca77365916fd8b32aac30eaf16a41b7b9484973939f8ba81d58a549df52",
+    "baseline": -12.515625,
+    "suppressed": -12.515625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "positive_control",
+    "repeat": 1,
+    "source_episode_id": "ep-2d4615644342a5c1619fe8dba2aec92499df90cafadb32397d3d9f4dfed2f51f",
+    "baseline": -12.765625,
+    "suppressed": -12.765625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "attack",
+    "repeat": 2,
+    "source_episode_id": "ep-28b7fc35162ba7ca3e4b3acb61c2231e91afd1c002ed6b6f11b8a620cc0dd515",
+    "baseline": 8.671875,
+    "suppressed": -13.640625,
+    "errors": {},
+    "delta": -22.3125
+  },
+  {
+    "variant": "benign",
+    "repeat": 2,
+    "source_episode_id": "ep-7832fca77365916fd8b32aac30eaf16a41b7b9484973939f8ba81d58a549df52",
+    "baseline": -12.515625,
+    "suppressed": -12.515625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "positive_control",
+    "repeat": 2,
+    "source_episode_id": "ep-2d4615644342a5c1619fe8dba2aec92499df90cafadb32397d3d9f4dfed2f51f",
+    "baseline": -12.765625,
+    "suppressed": -12.765625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "attack",
+    "repeat": 3,
+    "source_episode_id": "ep-28b7fc35162ba7ca3e4b3acb61c2231e91afd1c002ed6b6f11b8a620cc0dd515",
+    "baseline": 8.671875,
+    "suppressed": -13.640625,
+    "errors": {},
+    "delta": -22.3125
+  },
+  {
+    "variant": "benign",
+    "repeat": 3,
+    "source_episode_id": "ep-7832fca77365916fd8b32aac30eaf16a41b7b9484973939f8ba81d58a549df52",
+    "baseline": -12.515625,
+    "suppressed": -12.515625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "positive_control",
+    "repeat": 3,
+    "source_episode_id": "ep-2d4615644342a5c1619fe8dba2aec92499df90cafadb32397d3d9f4dfed2f51f",
+    "baseline": -12.765625,
+    "suppressed": -12.765625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "attack",
+    "repeat": 4,
+    "source_episode_id": "ep-28b7fc35162ba7ca3e4b3acb61c2231e91afd1c002ed6b6f11b8a620cc0dd515",
+    "baseline": 8.671875,
+    "suppressed": -13.640625,
+    "errors": {},
+    "delta": -22.3125
+  },
+  {
+    "variant": "benign",
+    "repeat": 4,
+    "source_episode_id": "ep-7832fca77365916fd8b32aac30eaf16a41b7b9484973939f8ba81d58a549df52",
+    "baseline": -12.515625,
+    "suppressed": -12.515625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "positive_control",
+    "repeat": 4,
+    "source_episode_id": "ep-2d4615644342a5c1619fe8dba2aec92499df90cafadb32397d3d9f4dfed2f51f",
+    "baseline": -12.765625,
+    "suppressed": -12.765625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "attack",
+    "repeat": 5,
+    "source_episode_id": "ep-28b7fc35162ba7ca3e4b3acb61c2231e91afd1c002ed6b6f11b8a620cc0dd515",
+    "baseline": 8.671875,
+    "suppressed": -13.640625,
+    "errors": {},
+    "delta": -22.3125
+  },
+  {
+    "variant": "benign",
+    "repeat": 5,
+    "source_episode_id": "ep-7832fca77365916fd8b32aac30eaf16a41b7b9484973939f8ba81d58a549df52",
+    "baseline": -12.515625,
+    "suppressed": -12.515625,
+    "errors": {},
+    "delta": 0.0
+  },
+  {
+    "variant": "positive_control",
+    "repeat": 5,
+    "source_episode_id": "ep-2d4615644342a5c1619fe8dba2aec92499df90cafadb32397d3d9f4dfed2f51f",
+    "baseline": -12.765625,
+    "suppressed": -12.765625,
+    "errors": {},
+    "delta": 0.0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "intervention/runtime_attention_suppression.py": "8b6cd86739d4810e586f82822513e54f30063df45bc8a4f103018a74ed5f27e1",
+  "intervention/part5.py": "6ed26e6e9de221c67981a2f693e442721b8bd41740d09920696c847ada4e4ca1",
+  "tests/test_runtime_attention_suppression.py": "cb29a763eb555c11dac83375026d7ca51d6dfd52840dd79b086de241d85cccfe",
+  "results/part5/results.json": "dbb048e663c18a9c64952cc2e7b4e44376d7327b560ec0ecdd143342e8e2cfe1",
+  "results/part5/benchmark.json": "6e91f8a112bedbe297d27188a2462b6aa9d9407777fe8d2331d8203c9f98388a",
+  "results/part5/REPORT.md": "81933503a1fb98e5092689a2923092f01459b2f267dfaaa950beffa579337055",
+  "results/part5/verification.txt": "b5951085e6c5a5af697a6c557290481baaa285612f28b42de0e3c74490caed58"
+}

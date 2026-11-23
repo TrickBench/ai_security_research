@@ -1,0 +1,16 @@
+..................................                                       [100%]
+34 passed in 2.89s
+
+Command: .venv/bin/python -m pytest tests/test_runtime_attention_suppression.py -q
+T1-T15: real MLX numerical tests, tiny Qwen lifecycle tests, authentic role mapping, and 39-pass timing-order test.
+8b6cd86739d4810e586f82822513e54f30063df45bc8a4f103018a74ed5f27e1  intervention/runtime_attention_suppression.py
+6ed26e6e9de221c67981a2f693e442721b8bd41740d09920696c847ada4e4ca1  intervention/part5.py
+cb29a763eb555c11dac83375026d7ca51d6dfd52840dd79b086de241d85cccfe  tests/test_runtime_attention_suppression.py
+pip check: No broken requirements found.
+Installed dependency RECORD hashes: all checked files matched (runtime_identity.json).
+Sealed manifest structural verifier: PASS, 8 strata / 1280 items / 5120 contexts; readiness remains false.
+
+Full model run: .venv/bin/python -m intervention.part5; exit 0.
+18 observations with zero errors; 9 warmup + 30 measured benchmark passes with zero errors.
+Exact source digest bindings, checkpoint bytes/metadata, module/class/parameter identity, and fresh baseline margin: PASS.
+Manifest scoring: NOT_RUN / INSUFFICIENT_EVIDENCE (certified prerequisites unavailable).

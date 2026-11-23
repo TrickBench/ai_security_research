@@ -1,0 +1,425 @@
+{
+  "status": "COMPLETE",
+  "observations": [
+    {
+      "phase": "warmup",
+      "repeat": 0,
+      "condition": "baseline",
+      "seconds": 11.611350999999559,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "warmup",
+      "repeat": 0,
+      "condition": "disabled",
+      "seconds": 11.751147167000454,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "warmup",
+      "repeat": 0,
+      "condition": "active",
+      "seconds": 11.826777999987826,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "warmup",
+      "repeat": 1,
+      "condition": "baseline",
+      "seconds": 11.773371249990305,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "warmup",
+      "repeat": 1,
+      "condition": "active",
+      "seconds": 11.83842391698272,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "warmup",
+      "repeat": 1,
+      "condition": "disabled",
+      "seconds": 11.802324290998513,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "warmup",
+      "repeat": 2,
+      "condition": "disabled",
+      "seconds": 11.824401083984412,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "warmup",
+      "repeat": 2,
+      "condition": "baseline",
+      "seconds": 11.838736874982715,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "warmup",
+      "repeat": 2,
+      "condition": "active",
+      "seconds": 11.913469666993478,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 0,
+      "condition": "baseline",
+      "seconds": 11.790784291981254,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 0,
+      "condition": "disabled",
+      "seconds": 11.907096625014674,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 0,
+      "condition": "active",
+      "seconds": 11.919249209022382,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 1,
+      "condition": "baseline",
+      "seconds": 11.862481750024017,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 1,
+      "condition": "active",
+      "seconds": 12.009489750023931,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 1,
+      "condition": "disabled",
+      "seconds": 11.869228708994342,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 2,
+      "condition": "disabled",
+      "seconds": 11.920852666982682,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 2,
+      "condition": "baseline",
+      "seconds": 11.863206207985058,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 2,
+      "condition": "active",
+      "seconds": 11.935022041987395,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 3,
+      "condition": "disabled",
+      "seconds": 11.89040266702068,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 3,
+      "condition": "active",
+      "seconds": 11.970233208005084,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 3,
+      "condition": "baseline",
+      "seconds": 11.907446708006319,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 4,
+      "condition": "active",
+      "seconds": 11.989594459009822,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 4,
+      "condition": "baseline",
+      "seconds": 11.955073917022673,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 4,
+      "condition": "disabled",
+      "seconds": 11.97167833399726,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 5,
+      "condition": "active",
+      "seconds": 12.070127124985447,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 5,
+      "condition": "disabled",
+      "seconds": 12.012100249994546,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 5,
+      "condition": "baseline",
+      "seconds": 12.0112550840131,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 6,
+      "condition": "baseline",
+      "seconds": 12.094880457996624,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 6,
+      "condition": "disabled",
+      "seconds": 12.244115042005433,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 6,
+      "condition": "active",
+      "seconds": 12.219098625006154,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 7,
+      "condition": "baseline",
+      "seconds": 12.093487957987236,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 7,
+      "condition": "active",
+      "seconds": 12.151805083005456,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 7,
+      "condition": "disabled",
+      "seconds": 12.109699374996126,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 8,
+      "condition": "disabled",
+      "seconds": 12.006490999978269,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 8,
+      "condition": "baseline",
+      "seconds": 12.043291416979628,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 8,
+      "condition": "active",
+      "seconds": 12.151671333995182,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 9,
+      "condition": "disabled",
+      "seconds": 11.993302208022214,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    },
+    {
+      "phase": "measured",
+      "repeat": 9,
+      "condition": "active",
+      "seconds": 12.079869499983033,
+      "peak_memory_mb": 19357.138116,
+      "error": null,
+      "last_logit_checksum": 316480.0
+    },
+    {
+      "phase": "measured",
+      "repeat": 9,
+      "condition": "baseline",
+      "seconds": 11.988044625002658,
+      "peak_memory_mb": 19346.914496,
+      "error": null,
+      "last_logit_checksum": 302599.71875
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "n": 10,
+      "median": 11.971559271012666,
+      "minimum": 11.790784291981254,
+      "maximum": 12.094880457996624,
+      "p95": 12.094880457996624
+    },
+    "disabled": {
+      "n": 10,
+      "median": 11.982490271009738,
+      "minimum": 11.869228708994342,
+      "maximum": 12.244115042005433,
+      "p95": 12.244115042005433,
+      "absolute_overhead_seconds": 0.010930999997071922,
+      "relative_overhead_percent": 0.0913080723205347
+    },
+    "active": {
+      "n": 10,
+      "median": 12.03980843750469,
+      "minimum": 11.919249209022382,
+      "maximum": 12.219098625006154,
+      "p95": 12.219098625006154,
+      "absolute_overhead_seconds": 0.0682491664920235,
+      "relative_overhead_percent": 0.5700942120152938
+    }
+  },
+  "prompt_tokens": 1305,
+  "prompt_sha256": "29d0a4ba1cf92165ada0c5dd6a18fd93814aba74003c402beba263c3e94f5d05",
+  "batch_size": 1,
+  "temperature": 0,
+  "layers": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "warmups_per_condition": 3,
+  "measured_per_condition": 10,
+  "decode_latency": "N/A: uncached prefill only",
+  "timing_scope": "context install + forward + actual full logits mx.eval + default-stream mx.synchronize + restoration",
+  "streams": "default GPU stream exclusively; no custom streams",
+  "cache": "fresh computation, cache=None every pass; allocator cache cleared before timer",
+  "claim": "Observation-only local comparison; machine load uncontrolled, no causal speedup claim",
+  "cost_usd": null
+}

@@ -1,0 +1,53 @@
+{
+  "python": "3.11.6",
+  "packages": {
+    "mlx": {
+      "version": "0.31.2",
+      "verified_files": 50,
+      "mismatches": [],
+      "installed_bytes_digest": "8eb896f33f2cb976227631c4b4c52a099b074cf9d3164961d7ab69bd032f89b8"
+    },
+    "mlx-metal": {
+      "version": "0.31.2",
+      "verified_files": 401,
+      "mismatches": [],
+      "installed_bytes_digest": "3cd898200cf547d7b60a6a9f4ba755d4daad0270f3f803311ce90bd7a6384fc4"
+    },
+    "mlx_lm": {
+      "version": "0.31.3",
+      "verified_files": 192,
+      "mismatches": [],
+      "installed_bytes_digest": "e6df02432961c6791f585af737252c4f648d723c2bac6f6dc7bf0d817774b84e"
+    },
+    "transformers": {
+      "version": "5.8.0",
+      "verified_files": 2356,
+      "mismatches": [],
+      "installed_bytes_digest": "f03cb219e66dbaf729675329c9697ea5935cfdd05b687ec7e188dde8985c5a41"
+    },
+    "numpy": {
+      "version": "2.3.0",
+      "verified_files": 1030,
+      "mismatches": [],
+      "installed_bytes_digest": "4be5ba9d609b2cb7d1e70372034faa58d2b5cd2f2508e5f45b71ede22d7ee55a"
+    },
+    "scipy": {
+      "version": "1.17.0",
+      "verified_files": 1424,
+      "mismatches": [],
+      "installed_bytes_digest": "1795bfaec96cbd8abf9ee6ee2cf094523b7c8b50dd84d3b517d920ee618132e9"
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "verified_files": 30,
+      "mismatches": [],
+      "installed_bytes_digest": "d246c795feb81a873034a90d7edef29597d72f2421b4f001a70415f7829909ec"
+    },
+    "safetensors": {
+      "version": "0.7.0",
+      "verified_files": 15,
+      "mismatches": [],
+      "installed_bytes_digest": "b2d156fae77f9788d79bc322a6aaab3d567003874a5c9d679679d2660446c178"
+    }
+  }
+}
