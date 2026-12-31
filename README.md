@@ -1,8 +1,8 @@
-# Taint AI Security Research
+# TrickBench Security Research
 
 This repository publishes reproducible studies on the security evaluation of AI models and agents. Each study is self-contained under `studies/`, with its own code, tests, synthetic fixtures, public aggregate data, and a README that states its methods, results, and evidence limitations.
 
-Published by [Taint](https://taint.ai).
+Published by [TrickBench](https://TrickBench.com).
 
 ## Research Index
 
